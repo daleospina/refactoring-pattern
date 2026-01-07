@@ -1,0 +1,23 @@
+
+- Todos los items tienen una fecha de venta (SellIn) la cual identifica el numero de dias que tiene el item para ser vendido
+- Todos los items tienen un valor de calidad (Quality) el cual identifica que tan valioso es el item
+- Al final de cada dia el sistema decrementa tanto la calidad como los dias pendientes para la venta
+
+Condiciones
+
+- Una vez se ha pasado el dia de la venta (SellIn), la calidad de los items se degrada dos veces mas rápido
+- "Aged Brie" es un item que actualmente incrementa su calidad al pasar los dias
+- La calidad de un item nunca es mayor a 50 
+- La calidad de un item nunca es negativa 
+- "Sulfuras" es un item legendario, nunca ha sido vendido o decrementado su calidad
+- "Backstage passes", es como el item "Aged Brie", incrementa su calidad en la medida que se acerca la fecha de venta, ademasla calidad incrementa en 2 cuando faltan 10 dias o menos para la fecha del concierto e incrementa en 3 cuando faltan 5 dias o menos, pero cuando pasa la fecha del concierto la calidad es cero (0)
+
+Requerimiento:
+
+- Se ha agregado un nuevo item llamado "Conjured" el cual se degrada (Quality) dos veces más rápido que un item normal
+
+Realice los cambios necesarios para modificar el método UpdateQuality y agregar el nuevo código que soportará la funcionalidad del nuevo item, recuerde que el sistema debe seguir funcionando correctamente.
+
+Nota:
+No altere el la clase ITEM
+
